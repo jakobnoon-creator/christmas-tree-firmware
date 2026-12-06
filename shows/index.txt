@@ -1,15 +1,15 @@
 # Song shows for the Christmas trees (tools/songshow/publish_shows.py)
 # id	bytes	crc32	ms	title
-1ae64a8b	15642	85db10f5	523591	A Christmas Festival
-8cbdb946	10493	c7467e38	302253	Final Waltz & Apotheosis
-5d8cc0e3	7427	efee2099	237506	In the Pine Forest
-b7a9ac5b	6412	aa6c98d2	142546	Jingle Bells
-0cf33a7c	5621	43590883	162360	Let It Snow! Let It Snow! Let It Snow!
-29d82daa	7948	934b07e9	143946	March
-2dbd427b	11944	09494abe	206493	Miniature Overture
-3b57caa9	16670	2e9f71e5	308124	O Tannenbaum
-221cbf7d	10900	064a73a8	145395	Skating
-841d61de	16221	8d75624d	220760	Sleigh Ride
-3cd16503	6103	ca45e271	67186	Trepak (Russian Dance)
-5cd187ec	3633	0d0daee5	65346	We Wish You A Merry Christmas
-9f34237e	10731	1036b1d4	270800	When My Heart Finds Christmas
+1ae64a8b	15642	76f62b66	523591	A Christmas Festival
+8cbdb946	10493	9739fb59	302253	Final Waltz & Apotheosis
+5d8cc0e3	7427	26c400bb	237506	In the Pine Forest
+b7a9ac5b	6412	619ebca1	142546	Jingle Bells
+0cf33a7c	5621	6b5efb92	162360	Let It Snow! Let It Snow! Let It Snow!
+29d82daa	7948	dd9f1498	143946	March
+2dbd427b	11944	2bbb1e0a	206493	Miniature Overture
+3b57caa9	16670	a9e7fdd6	308124	O Tannenbaum
+221cbf7d	10900	cb686dd9	145395	Skating
+841d61de	16221	89cdefca	220760	Sleigh Ride
+3cd16503	6103	c2037922	67186	Trepak (Russian Dance)
+5cd187ec	3633	74622ea3	65346	We Wish You A Merry Christmas
+9f34237e	10731	8bbea4ed	270800	When My Heart Finds Christmas
