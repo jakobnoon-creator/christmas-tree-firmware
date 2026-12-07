@@ -1,7 +1,7 @@
 # Song shows for the Christmas trees (tools/songshow/publish_shows.py)
 # id	bytes	crc32	ms	title
 1ae64a8b	18532	c38e8977	523591	A Christmas Festival
-ec69aed8	8204	1c4dff9e	147433	Children's Galop and Entry of the Parents
+ec69aed8	8204	b4b6ab9b	147253	Children's Galop and Entry of the Parents
 1babe2db	10577	7f65d685	256773	Decoration of the Christmas Tree
 8cbdb946	10525	36f35a34	302253	Final Waltz & Apotheosis
 5d8cc0e3	7927	01992093	237506	In the Pine Forest
