@@ -1,6 +1,6 @@
 # Song shows for the Christmas trees (tools/songshow/publish_shows.py)
 # id	bytes	crc32	ms	title
-1ae64a8b	15642	76f62b66	523591	A Christmas Festival
+1ae64a8b	17668	b066b0b1	523591	A Christmas Festival
 8cbdb946	10493	9739fb59	302253	Final Waltz & Apotheosis
 5d8cc0e3	7763	0ece910a	237506	In the Pine Forest
 b7a9ac5b	6412	619ebca1	142546	Jingle Bells
