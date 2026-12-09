@@ -11,6 +11,7 @@ b7a9ac5b	6444	1d8919b9	142546	Jingle Bells
 29d82daa	7988	044b196c	143946	March
 2dbd427b	12664	5ddc8dbf	206493	Miniature Overture
 3b57caa9	16806	e7f32906	308124	O Tannenbaum
+8ccb31ab	10408	27b2a179	154640	Santa Claus Is Comin' to Town
 221cbf7d	10940	eaf90b85	145395	Skating
 841d61de	16297	7634fb6c	220760	Sleigh Ride
 3cd16503	7327	f445a9c2	67186	Trepak (Russian Dance)
