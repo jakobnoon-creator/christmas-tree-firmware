@@ -18,4 +18,5 @@ b7a9ac5b	6444	1d8919b9	142546	Jingle Bells
 8149e774	13205	7166d394	231173	This Christmas
 3cd16503	7327	f445a9c2	67186	Trepak (Russian Dance)
 5cd187ec	3665	885ee884	65346	We Wish You A Merry Christmas
+25708625	8917	3b584fbd	147800	What Christmas Means To Me
 9f34237e	10731	35e5a152	270800	When My Heart Finds Christmas
