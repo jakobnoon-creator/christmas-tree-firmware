@@ -1,6 +1,7 @@
 # Song shows for the Christmas trees (tools/songshow/publish_shows.py)
 # id	bytes	crc32	ms	title
 1ae64a8b	18532	c38e8977	523591	A Christmas Festival
+917923a2	15696	f5639218	342750	Arrival of Drosselmayer
 ec69aed8	8204	b4b6ab9b	147253	Children's Galop and Entry of the Parents
 33b67ec8	16779	f9f75341	366210	Christmas Time Is Here
 1babe2db	10577	7f65d685	256773	Decoration of the Christmas Tree
@@ -18,5 +19,5 @@ b7a9ac5b	6444	1d8919b9	142546	Jingle Bells
 8149e774	13205	7166d394	231173	This Christmas
 3cd16503	7327	f445a9c2	67186	Trepak (Russian Dance)
 5cd187ec	3665	885ee884	65346	We Wish You A Merry Christmas
-25708625	8917	3b584fbd	147800	What Christmas Means To Me
+25708625	9149	6c22cfcb	147800	What Christmas Means To Me
 9f34237e	10731	35e5a152	270800	When My Heart Finds Christmas
