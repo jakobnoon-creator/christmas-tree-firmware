@@ -1,6 +1,6 @@
 # Song shows for the Christmas trees (tools/songshow/publish_shows.py)
 # id	bytes	crc32	ms	title
-1ae64a8b	18532	c38e8977	523591	A Christmas Festival
+1ae64a8b	20980	7be51696	523591	A Christmas Festival
 47103c66	15696	e83a5085	343240	Arrival of Drosselmeyer
 ec69aed8	8204	b4b6ab9b	147253	Children's Galop and Entry of the Parents
 33b67ec8	16862	f207a24c	366152	Christmas Time Is Here
