@@ -1,2 +1,2 @@
 # Christmas tree firmware (1.8.6+ trees read this): version, bytes, md5, file
-1.8.18	1792752	34ad4a924360632865f49995f03910b8	treelight2026-1.8.18.bin
+1.8.20	1736736	c019a0ea3f9316db56de709a88e6a51f	treelight2026-1.8.20.bin
